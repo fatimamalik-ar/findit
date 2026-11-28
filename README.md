@@ -1,17 +1,55 @@
-# findit
+# FindIt
 
-A new Flutter project.
+A campus lost-and-found app built with **Flutter** and **Firebase**. Students can post items they lost or found, search and filter the list, and contact the person who posted an item.
 
-## Getting Started
+**Live demo:** https://findit-58c3a.web.app
 
-This project is a starting point for a Flutter application.
+## Screenshots
 
-A few resources to get you started if this is your first Flutter project:
+| Login | Home | Post item |
+|-------|------|-----------|
+| ![Login](screenshots/login.png) | ![Home](screenshots/home.png) | ![Post item](screenshots/post.png) |
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Features
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Email and password sign up and login (Firebase Authentication)
+- Post a lost or found item with a name, place and type
+- Items are saved in the cloud and update on screen in real time (Cloud Firestore)
+- Search by item name or place, and filter by Lost or Found
+- Contact button shows the email of the person who posted
+- Only the person who posted an item can mark it as returned
+- Light and dark theme, and a layout that fits both phone and desktop screens
+
+## Tech stack
+
+- Flutter and Dart
+- Firebase Authentication
+- Cloud Firestore, with security rules that allow only signed-in users to read, and only the owner to edit or delete
+- Firebase Hosting
+
+## Run it locally
+
+1. Install [Flutter](https://docs.flutter.dev/get-started/install).
+2. Clone this repository:
+   ```
+   git clone https://github.com/fatimamalik-ar/findit.git
+   cd findit
+   ```
+3. Get the packages:
+   ```
+   flutter pub get
+   ```
+4. Run it in Chrome:
+   ```
+   flutter run -d chrome
+   ```
+
+## Planned next
+
+- Photo upload for items
+- A "My posts" filter
+- Running and testing on an Android device
+
+## Author
+
+Fatima Zaheer, BSc Computer Science, Air University Multan

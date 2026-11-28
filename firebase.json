@@ -1,1 +1,36 @@
-{"flutter":{"platforms":{"android":{"default":{"projectId":"findit-58c3a","appId":"1:777348011023:android:c070fc4ef0af02ff44ff7a","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"findit-58c3a","configurations":{"android":"1:777348011023:android:c070fc4ef0af02ff44ff7a","web":"1:777348011023:web:068f44a981c137c344ff7a"}}}}}}
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "findit-58c3a",
+          "appId": "1:777348011023:android:c070fc4ef0af02ff44ff7a",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "findit-58c3a",
+          "configurations": {
+            "android": "1:777348011023:android:c070fc4ef0af02ff44ff7a",
+            "web": "1:777348011023:web:068f44a981c137c344ff7a"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
